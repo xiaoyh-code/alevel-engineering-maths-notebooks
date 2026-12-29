@@ -2,9 +2,11 @@
 
 Pearson Edexcel International A Level Mathematics · 2026/27
 
+> 無論科技如何革新、AI 如何演進，紮實的數學根基始終是工程學的根本。唯有掌握這些核心知識，學生才能真正駕馭未來，投入瞬息萬變的技術世界。
+
 由 14 個單元、101 章數學出發，認識機械人、電子、機械設計與人工智能。另附一個循線車實驗。
 
-[互動技能樹](https://alevel-engineering-maths.xyh9979.com/)　·　[全書目錄](https://alevel-engineering-maths.xyh9979.com/#catalog)　·　[離線 Notebook 合集](https://alevel-engineering-maths.xyh9979.com/notebooks.zip)
+[互動技能樹](https://alevel-engineering-maths.xyh9979.com/#map)　·　[全書目錄](https://alevel-engineering-maths.xyh9979.com/#catalog)　·　[離線 Notebook 合集](https://alevel-engineering-maths.xyh9979.com/notebooks.zip)
 
 ## 從一個參數開始
 
