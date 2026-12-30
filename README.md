@@ -6,7 +6,7 @@ Pearson Edexcel International A Level Mathematics · 2026/27
 
 由 14 個單元、101 章數學出發，認識機械人、電子、機械設計與人工智能。另附一個循線車實驗。
 
-[互動技能樹](https://alevel-engineering-maths.xyh9979.com/#map)　·　[全書目錄](https://alevel-engineering-maths.xyh9979.com/#catalog)　·　[離線 Notebook 合集](https://alevel-engineering-maths.xyh9979.com/notebooks.zip)
+[互動技能樹](https://alevel-engineering-maths.xyh9979.com/#map)　·　[全書目錄](https://alevel-engineering-maths.xyh9979.com/#catalog)　·　[專業課](https://alevel-engineering-maths.xyh9979.com/#courses)　·　[離線 Notebook 合集](https://alevel-engineering-maths.xyh9979.com/notebooks.zip)
 
 ## 從一個參數開始
 
@@ -17,6 +17,19 @@ Pearson Edexcel International A Level Mathematics · 2026/27
 每份檔案都有完整的 Python 3 程式、中文概念解釋和原文閱讀位置。亦可下載後在安裝了 NumPy 和 Matplotlib 的 Jupyter 開啟。例子用作教學示範。有限元素分析只出現在五章的選讀延伸。
 
 [P1](#p1)　·　[P2](#p2)　·　[P3](#p3)　·　[P4](#p4)　·　[FP1](#fp1)　·　[FP2](#fp2)　·　[FP3](#fp3)　·　[M1](#m1)　·　[M2](#m2)　·　[M3](#m3)　·　[S1](#s1)　·　[S2](#s2)　·　[S3](#s3)　·　[D1](#d1)　·　[循線車](#filter)
+
+## 機械人實驗 · Robotics
+
+下列各章的 Notebook 末段有一格可獨立執行的「機械人實驗」。由相機找到一件零件，跟着算出夾爪要去的位置，最後再看迷宮車怎樣轉彎。
+
+| 互動圖 | 課本章號 | 在 Colab 執行 |
+|---|---|---|
+| [從相機到機械臂底座 · Camera to robot base](https://alevel-engineering-maths.xyh9979.com/#courses/robotics/frames) | [FP1.6](FP1.6.ipynb) | [Open in Colab](https://colab.research.google.com/github/xiaoyh-code/alevel-engineering-maths-notebooks/blob/main/FP1.6.ipynb) |
+| [由關節角找夾爪位置 · Forward kinematics](https://alevel-engineering-maths.xyh9979.com/#courses/robotics/forward) | [P3.4](P3.4.ipynb) | [Open in Colab](https://colab.research.google.com/github/xiaoyh-code/alevel-engineering-maths-notebooks/blob/main/P3.4.ipynb) |
+| [同一個落點，兩種肘姿 · Inverse kinematics](https://alevel-engineering-maths.xyh9979.com/#courses/robotics/inverse) | [P1.6](P1.6.ipynb) | [Open in Colab](https://colab.research.google.com/github/xiaoyh-code/alevel-engineering-maths-notebooks/blob/main/P1.6.ipynb) |
+| [伸直時失去的方向 · Jacobian and singularities](https://alevel-engineering-maths.xyh9979.com/#courses/robotics/singularity) | [FP1.5](FP1.5.ipynb) | [Open in Colab](https://colab.research.google.com/github/xiaoyh-code/alevel-engineering-maths-notebooks/blob/main/FP1.5.ipynb) |
+| [準時到達，輕輕停下 · Cubic time scaling](https://alevel-engineering-maths.xyh9979.com/#courses/robotics/trajectory) | [P1.8](P1.8.ipynb) | [Open in Colab](https://colab.research.google.com/github/xiaoyh-code/alevel-engineering-maths-notebooks/blob/main/P1.8.ipynb) |
+| [左右輪差多少才會轉彎？ · Differential drive](https://alevel-engineering-maths.xyh9979.com/#courses/robotics/drive) | [P1.7](P1.7.ipynb) | [Open in Colab](https://colab.research.google.com/github/xiaoyh-code/alevel-engineering-maths-notebooks/blob/main/P1.7.ipynb) |
 
 ## P1
 
