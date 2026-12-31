@@ -1,5 +1,7 @@
 # 數學落地 · Mathematics in Motion
 
+[English edition](en/README.md)
+
 Pearson Edexcel International A Level Mathematics · 2026/27
 
 > 無論科技如何革新、AI 如何演進，紮實的數學根基始終是工程學的根本。唯有掌握這些核心知識，學生才能真正駕馭未來，投入瞬息萬變的技術世界。
