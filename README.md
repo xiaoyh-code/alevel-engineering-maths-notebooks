@@ -4,7 +4,7 @@ Pearson Edexcel International A Level Mathematics · 2026/27
 
 > 無論科技如何革新、AI 如何演進，紮實的數學根基始終是工程學的根本。唯有掌握這些核心知識，學生才能真正駕馭未來，投入瞬息萬變的技術世界。
 
-由 14 個單元、101 章數學出發，認識機械人、電子、機械設計與人工智能。另附一個循線車實驗。
+由 14 個單元、101 章數學出發，認識機械人、電子、機械設計與人工智能。另附循線車及 SO-101 自主抓取實驗。
 
 [互動技能樹](https://alevel-engineering-maths.xyh9979.com/#map)　·　[全書目錄](https://alevel-engineering-maths.xyh9979.com/#catalog)　·　[專業課](https://alevel-engineering-maths.xyh9979.com/#courses)　·　[離線 Notebook 合集](https://alevel-engineering-maths.xyh9979.com/notebooks.zip)
 
@@ -14,9 +14,15 @@ Pearson Edexcel International A Level Mathematics · 2026/27
 2. 在「參數」格改一個值，再選「執行階段 → 全部執行」。想保留修改，可儲存副本。
 3. 例如在 P1.6 把目標距離從 70 mm 調到 10 mm，圖中便會看到機械臂中央不能到達的區域。
 
-每份檔案都有完整的 Python 3 程式、中文概念解釋和原文閱讀位置。亦可下載後在安裝了 NumPy 和 Matplotlib 的 Jupyter 開啟。例子用作教學示範。有限元素分析只出現在五章的選讀延伸。
+各章都有一道與實驗相關的 IAL 題目和 Pearson 原卷出處。原題節譯和題型改編分別標明。各章另有 Python 程式、中文概念解釋和原文閱讀位置，可在安裝了 NumPy 和 Matplotlib 的 Jupyter 開啟。SO-101 專題另需 Python 3.12 或以上和 LeRobot，Colab 有安裝格。有限元素分析只出現在五章的選讀延伸。
 
 [P1](#p1)　·　[P2](#p2)　·　[P3](#p3)　·　[P4](#p4)　·　[FP1](#fp1)　·　[FP2](#fp2)　·　[FP3](#fp3)　·　[M1](#m1)　·　[M2](#m2)　·　[M3](#m3)　·　[S1](#s1)　·　[S2](#s2)　·　[S3](#s3)　·　[D1](#d1)　·　[循線車](#filter)
+
+## SO-101 自主抓取 · Autonomous pick and place
+
+[十步互動圖](https://alevel-engineering-maths.xyh9979.com/#courses/so101)　·　[Notebook](so101.ipynb)　·　[Open in Colab](https://colab.research.google.com/github/xiaoyh-code/alevel-engineering-maths-notebooks/blob/main/so101.ipynb)
+
+由像素中心到關節角，用 50 段合成示範訓練 ACT，再在 16 個留出位置比較固定重播和模型預測。動作只在模擬中執行。從 Colab 下載 so101-act.json 後可在網頁第 07 步載入。
 
 ## 機械人實驗 · Robotics
 
